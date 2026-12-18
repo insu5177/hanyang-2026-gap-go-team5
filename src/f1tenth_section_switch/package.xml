@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>f1tenth_section_switch</name>
+  <version>0.3.0</version>
+  <description>Camera and LiDAR section switching with isolated preview</description>
+  <maintainer email="team@example.invalid">F1TENTH Team 5</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>rcl_interfaces</exec_depend>
+  <exec_depend>builtin_interfaces</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>ackermann_msgs</exec_depend>
+  <exec_depend>vesc_msgs</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>gap_follow</exec_depend>
+  <exec_depend>camera_perception</exec_depend>
+  <exec_depend>f1tenth_current_control</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

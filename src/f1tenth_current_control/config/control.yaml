@@ -1,0 +1,73 @@
+# EXAMPLE LOW-SPEED SETTINGS. Measure your own hardware values before real output.
+current_controller:
+  ros__parameters:
+    output_enabled: false
+    calibration_confirmed: false
+    rate: 50.0
+    reference_topic: /drive
+    odom_topic: /vesc/odom
+    odom_child_frame: base_link
+    telemetry_topic: /sensors/core
+    enable_topic: /control/enable
+    estop_topic: /control/estop
+    current_topic: /commands/motor/current
+    brake_topic: /commands/motor/brake
+    servo_topic: /commands/servo/position
+    speed_topic: /commands/motor/speed
+    duty_topic: /commands/motor/duty_cycle
+    position_topic: /commands/motor/position
+    reference_timeout: 0.25
+    odom_timeout: 0.20
+    telemetry_timeout: 0.30
+    enable_timeout: 0.25
+    max_loop_dt: 0.10
+    future_tolerance: 0.05
+    kp: 12.0
+    ki: 1.0
+    ff_accel: 0.0
+    integral_max: 2.0
+    drive_max: 5.0
+    brake_max: 2.0
+    corner_enabled: true
+    corner_min: 1.0
+    corner_start: 0.08
+    corner_full: 0.30
+    speed_max: 4.0
+    speed_hard_limit: 4.3
+    accel_max: 3.0
+    decel_max: 0.8
+    current_slew: 50.0
+    steering_max: 0.35
+    steering_rate: 0.8
+    stop_speed: 0.08
+    stop_brake: 1.0
+    fault_brake: 1.0
+    fault_brake_seconds: 1.0
+    motor_direction: 1.0
+    motor_current_hard_limit: 6.0
+    servo_gain: -1.0
+    servo_offset: 0.5
+    servo_min: 0.15
+    servo_max: 0.85
+    # EXAMPLE ONLY for 3S LiPo; check cell count, state of charge and BMS first.
+    voltage_min: 9.6
+    voltage_max: 12.7
+    temperature_field: auto
+    pcb_temp_max: 65.0
+path_tracker:
+  ros__parameters:
+    path_topic: /control/path
+    odom_topic: /car_state/odom
+    output_topic: /pure_pursuit_cmd
+    rate: 30.0
+    timeout: 0.30
+    wheelbase: 0.33
+    lookahead_min: 0.5
+    lookahead_max: 1.2
+    lookahead_time: 0.4
+    lateral_accel_max: 1.0
+    decel_max: 0.8
+    speed_max: 1.0
+    goal_tolerance: 0.12
+    max_path_distance: 0.75
+    steering_max: 0.35

@@ -1,0 +1,62 @@
+# 각도·거리·시간 단위는 이름과 README 참고. 실차 장착 및 제동은 확인 필요.
+/**:
+  ros__parameters:
+    # 주행 가드와 Gap이 공유하는 뒤차축 중심 기준 차체 및 LiDAR 치수 (m).
+    car_front: 0.36
+    car_rear: 0.24
+    car_half_width: 0.155
+    lidar_offset: 0.20
+    wheelbase: 0.3302
+    lidar_yaw_deg: 0.0
+    steering_max: 0.35
+    steering_rate_deg_s: 100.0
+    sensor_timeout: 0.3
+
+reactive_node:
+  ros__parameters:
+    # 갭 후보 각도 계산용 장애물 주변 반경 (m).
+    bubble_radius: 0.10
+
+section_switch:
+  ros__parameters:
+    confirm_s: 0.3
+    command_timeout: 0.25
+    camera_command_timeout: 0.3
+    odom_timeout: 0.2
+    wall_range: 1.0
+    wall_length: 0.4
+    wall_angle_min_deg: 30.0
+    wall_angle_max_deg: 90.0
+    wall_cluster_gap: 0.12
+    wall_gap_deg: 3.0
+    wall_min_points: 5
+    coverage_min: 0.01
+    allow_estimated_entry: false
+    allow_lidar_without_camera: false
+    transition_s: 0.3
+    transition_factor: 0.8
+    controller_steer_rate: 0.80
+    speed_max: 1.0
+    reduce_lidar_speed_on_blockage: true
+    lidar_speed_recovery_accel: 0.6
+    recovery_speed: 0.5
+    recovery_distance: 1.0
+    recovery_slow_distance: 0.6
+    recovery_steer_deg: 10.0
+    # 실차 검증 전의 제동 모델 가정값.
+    brake_decel: 0.8
+    brake_latency: 0.2
+    brake_margin: 0.1
+    guard_margin: 0.018
+    # Confirm the TEA driver's no-return semantics before opting in.
+    allow_positive_inf: false
+    standstill_speed: 0.02
+    telemetry_timeout: 0.3
+
+camera_cmd_adapter:
+  ros__parameters:
+    # 속도(m/s)와 조향각(rad)은 미리보기용 임시값.
+    speed: 0.30
+    steering_max_rad: 0.35
+    lane_timeout: 0.30
+    following_timeout: 0.3

@@ -1,0 +1,37 @@
+# Reproduce the 2026-12-04 04:32 KST track run.
+# This profile enables hardware output and assumes the same vehicle and track setup.
+launch:
+  - let:
+      name: lidar_0432_recovery
+      value: "$(dirname)/../recovery/pre-gap-side-clearance-VEjE98"
+  - include:
+      file: "$(find-pkg-share f1tenth_section_switch)/launch/section_switch_bringup.launch.py"
+      arg:
+        - name: config
+          value: "$(var lidar_0432_recovery)/files/src/f1tenth_section_switch/config/switch.yaml"
+        - name: controller_config
+          value: "$(var lidar_0432_recovery)/control_verified.yaml"
+        - name: sac_model
+          value: robust
+        - name: camera_source
+          value: external
+        - name: lidar_only
+          value: "true"
+        - name: scan_clock
+          value: sensor_relative
+        - name: drive_profile
+          value: joystick
+        - name: lidar_policy
+          value: guarded
+        - name: manual_button
+          value: "5"
+        - name: output_topic
+          value: /drive
+        - name: allow_drive
+          value: "true"
+        - name: start_current_controller
+          value: "true"
+        - name: hardware_output
+          value: "true"
+        - name: track_zero_as_clear
+          value: "true"

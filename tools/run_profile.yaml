@@ -1,0 +1,17 @@
+# 주행별로 복사해 실측값을 입력한다. null은 미측정이다.
+vehicle_id: null
+length_m: null
+width_m: null
+wheelbase_m: null
+track_width_m: null
+wheel_radius_m: null
+mass_kg: null
+steering_limits_rad: {left: null, right: null}
+map_id: null
+surface: null
+lighting: null
+driving_mode: null
+policy_checkpoint: null
+scenario: null  # 예: 정지 상태 센서 잡음, 직선 가감속, 일정 반경 선회
+reference_source: null  # 외부 위치 측정 장치 또는 실측 거리 등
+notes: null

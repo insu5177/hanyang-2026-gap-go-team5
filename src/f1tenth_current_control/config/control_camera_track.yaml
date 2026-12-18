@@ -1,0 +1,16 @@
+# Current limits from the recorded session-10 joystick run.
+# Confirm this vehicle's calibration before enabling hardware output.
+current_controller:
+  ros__parameters:
+    calibration_confirmed: false
+    startup_current: 32.0
+    startup_first_current: 15.0
+    startup_full_speed: 0.0
+    startup_release_on_motion: true
+    running_assist: 14.0
+    drive_max: 16.0
+    corner_min: 14.0
+    motor_current_hard_limit: 38.0
+    speed_max: 1.0
+    speed_hard_limit: 1.6
+    servo_offset: 0.4554

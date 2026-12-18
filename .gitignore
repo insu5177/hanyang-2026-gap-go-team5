@@ -1,0 +1,11 @@
+/build/
+/install/
+/log/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+/runs/
+/results/lidar_*/manual_runs/
+/results/lidar_*/wall_scan_*/
